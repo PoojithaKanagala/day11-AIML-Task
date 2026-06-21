@@ -1,0 +1,1201 @@
+Student_ID,Skill_Name,Skill_Score,Assessment_Score,Course_Completion_Percentage,Learning_Hours,Assignment_Completion_Rate,Login_Frequency,Skill_Category,Proficiency_Level
+S055,Excel,91,48,47,29,60,23,Analytics,Advanced
+S062,PyTorch,44,95,94,21,40,47,AI,Beginner
+S125,NLP,52,91,84,115,56,33,AI,Beginner
+S123,Git,61,66,76,161,67,12,Tools,Intermediate
+S134,Python,89,64,100,33,94,19,Programming,Advanced
+S131,Big Data,47,88,74,73,54,40,Engineering,Beginner
+S010,AWS,68,85,47,40,94,48,Cloud,Intermediate
+S101,Statistics,78,84,34,149,98,5,Analytics,Intermediate
+S146,SQL,59,54,75,140,89,52,Database,Beginner
+S037,Git,84,66,78,92,41,60,Tools,Advanced
+S078,Data Visualization,72,45,45,23,44,26,Visualization,Intermediate
+S016,Machine Learning,72,93,81,144,48,10,AI,Intermediate
+S113,Statistics,97,40,74,190,91,27,Analytics,Advanced
+S085,Deep Learning,93,65,37,85,90,10,AI,Advanced
+S068,Excel,56,57,92,83,84,10,Analytics,Beginner
+S006,Big Data,58,96,75,7,97,15,Engineering,Beginner
+S067,NLP,89,43,69,166,35,46,AI,Advanced
+S106,Pandas,54,68,92,79,95,55,Programming,Beginner
+S137,Git,100,50,61,58,85,53,Tools,Advanced
+S129,Git,41,91,100,90,44,36,Tools,Beginner
+S086,Data Visualization,83,48,92,197,44,45,Visualization,Advanced
+S016,Data Visualization,62,79,43,144,34,24,Visualization,Intermediate
+S092,MLOps,66,54,57,148,65,48,Engineering,Intermediate
+S019,NumPy,49,54,70,168,36,19,Programming,Beginner
+S024,NLP,92,46,51,109,98,49,AI,Advanced
+S084,Statistics,98,43,53,135,57,41,Analytics,Advanced
+S080,Computer Vision,79,40,71,38,89,5,AI,Intermediate
+S034,PyTorch,43,82,62,41,64,51,AI,Beginner
+S114,Statistics,82,86,77,33,62,46,Analytics,Advanced
+S067,Linux,40,41,72,135,82,5,Tools,Beginner
+S093,Machine Learning,40,76,41,184,51,27,AI,Beginner
+S056,Data Visualization,64,49,40,98,69,35,Visualization,Intermediate
+S043,Excel,58,66,42,185,35,17,Analytics,Beginner
+S034,MLOps,82,89,53,22,51,53,Engineering,Advanced
+S073,Linux,58,96,77,110,61,57,Tools,Beginner
+S051,PyTorch,96,66,40,190,88,40,AI,Advanced
+S108,Git,76,69,84,61,82,45,Tools,Intermediate
+S062,Data Visualization,54,63,53,146,73,40,Visualization,Beginner
+S097,Azure,52,58,81,188,94,25,Cloud,Beginner
+S044,Linux,71,42,98,143,77,16,Tools,Intermediate
+S054,Git,44,87,96,101,34,57,Tools,Beginner
+S024,SQL,55,85,98,8,34,24,Database,Beginner
+S084,PyTorch,84,83,46,131,72,25,AI,Advanced
+S037,AWS,99,52,83,190,64,60,Cloud,Advanced
+S132,MLOps,48,44,72,158,48,31,Engineering,Beginner
+S080,Data Visualization,75,95,81,37,48,19,Visualization,Intermediate
+S136,Pandas,97,75,97,136,53,23,Programming,Advanced
+S064,Excel,90,42,48,81,60,18,Analytics,Advanced
+S009,Data Engineering,86,76,50,195,79,49,Engineering,Advanced
+S019,Excel,65,82,48,122,83,25,Analytics,Intermediate
+S138,TensorFlow,61,83,31,20,69,14,AI,Intermediate
+S150,TensorFlow,52,88,100,102,77,54,AI,Beginner
+S033,TensorFlow,68,79,37,71,100,40,AI,Intermediate
+S077,Azure,94,71,46,137,77,20,Cloud,Advanced
+S144,Azure,52,51,83,20,65,41,Cloud,Beginner
+S021,Machine Learning,54,81,62,78,41,49,AI,Beginner
+S061,Tableau,92,43,91,32,59,7,Visualization,Advanced
+S117,AWS,63,56,57,49,68,19,Cloud,Intermediate
+S091,Big Data,94,54,66,38,67,13,Engineering,Advanced
+S113,Machine Learning,97,51,41,14,84,44,AI,Advanced
+S134,NumPy,55,65,32,153,51,28,Programming,Beginner
+S092,AWS,65,99,87,178,45,7,Cloud,Intermediate
+S113,Git,64,84,50,31,32,26,Tools,Intermediate
+S127,Tableau,70,90,83,29,88,34,Visualization,Intermediate
+S136,Big Data,45,58,37,143,99,54,Engineering,Beginner
+S010,Statistics,65,99,81,59,53,11,Analytics,Intermediate
+S103,NLP,67,89,64,92,52,56,AI,Intermediate
+S074,NLP,85,95,91,33,70,8,AI,Advanced
+S143,PyTorch,100,99,66,192,75,53,AI,Advanced
+S047,Machine Learning,56,66,56,118,68,50,AI,Beginner
+S019,Computer Vision,57,94,39,147,99,43,AI,Beginner
+S060,Data Engineering,85,78,65,148,45,15,Engineering,Advanced
+S055,Git,68,89,66,8,82,31,Tools,Intermediate
+S043,Big Data,73,82,55,18,44,27,Engineering,Intermediate
+S112,Data Engineering,67,95,46,147,49,40,Engineering,Intermediate
+S129,NumPy,87,51,84,37,86,45,Programming,Advanced
+S023,Data Visualization,63,85,75,148,91,35,Visualization,Intermediate
+S060,NLP,87,42,40,156,53,20,AI,Advanced
+S048,SQL,82,45,66,170,67,37,Database,Advanced
+S124,Azure,98,75,57,190,65,23,Cloud,Advanced
+S060,Power BI,58,84,69,185,51,35,Visualization,Beginner
+S137,Azure,40,50,94,77,78,49,Cloud,Beginner
+S094,Excel,41,76,86,180,65,52,Analytics,Beginner
+S124,Data Engineering,61,75,60,177,46,25,Engineering,Intermediate
+S059,Excel,83,61,82,94,37,46,Analytics,Advanced
+S064,Big Data,50,42,62,121,72,20,Engineering,Beginner
+S116,Pandas,87,69,60,130,35,39,Programming,Advanced
+S060,TensorFlow,67,69,58,35,57,33,AI,Intermediate
+S048,Computer Vision,93,87,56,13,100,23,AI,Advanced
+S013,Computer Vision,63,97,95,176,35,20,AI,Intermediate
+S082,Git,95,49,77,65,98,8,Tools,Advanced
+S048,Azure,76,86,90,97,54,22,Cloud,Intermediate
+S122,Python,99,41,58,145,46,16,Programming,Advanced
+S089,Big Data,98,98,36,127,62,31,Engineering,Advanced
+S022,SQL,67,41,89,12,87,35,Database,Intermediate
+S026,Linux,43,55,59,196,73,56,Tools,Beginner
+S095,NumPy,93,62,62,14,52,29,Programming,Advanced
+S019,Power BI,54,84,78,124,41,19,Visualization,Beginner
+S036,MLOps,76,78,71,144,63,33,Engineering,Intermediate
+S145,NumPy,47,49,64,70,67,14,Programming,Beginner
+S024,Computer Vision,50,98,66,141,58,36,AI,Beginner
+S129,Excel,46,43,78,184,51,35,Analytics,Beginner
+S118,Computer Vision,97,41,32,98,63,45,AI,Advanced
+S046,Linux,94,67,76,189,95,28,Tools,Advanced
+S041,Linux,74,43,88,181,63,10,Tools,Intermediate
+S045,Python,77,95,43,106,32,38,Programming,Intermediate
+S124,NumPy,53,46,37,80,78,54,Programming,Beginner
+S052,SQL,95,43,73,194,35,12,Database,Advanced
+S129,Big Data,51,89,53,136,86,53,Engineering,Beginner
+S122,Computer Vision,91,47,49,181,82,42,AI,Advanced
+S018,Python,69,82,75,194,36,29,Programming,Intermediate
+S054,MLOps,90,57,99,109,59,46,Engineering,Advanced
+S149,Statistics,98,44,60,158,77,33,Analytics,Advanced
+S028,AWS,70,90,78,77,77,17,Cloud,Intermediate
+S103,Big Data,73,93,50,136,56,55,Engineering,Intermediate
+S119,Computer Vision,81,55,41,41,52,35,AI,Advanced
+S064,Big Data,46,91,62,145,86,20,Engineering,Beginner
+S084,Pandas,88,40,54,154,69,34,Programming,Advanced
+S088,Computer Vision,64,44,67,103,63,41,AI,Intermediate
+S111,Git,68,62,89,131,51,39,Tools,Intermediate
+S116,NumPy,82,43,54,191,81,44,Programming,Advanced
+S087,Machine Learning,66,62,46,96,66,22,AI,Intermediate
+S108,SQL,56,86,94,176,61,15,Database,Beginner
+S134,MLOps,51,43,85,6,65,31,Engineering,Beginner
+S142,NumPy,54,88,98,112,96,55,Programming,Beginner
+S033,NLP,61,93,39,8,90,49,AI,Intermediate
+S122,SQL,85,66,70,166,37,30,Database,Advanced
+S079,SQL,54,43,100,176,43,8,Database,Beginner
+S081,Data Engineering,46,91,98,106,81,15,Engineering,Beginner
+S149,Power BI,61,72,58,191,94,47,Visualization,Intermediate
+S061,Data Engineering,55,82,53,115,40,13,Engineering,Beginner
+S149,TensorFlow,93,87,87,73,50,9,AI,Advanced
+S061,Statistics,71,87,89,95,85,44,Analytics,Intermediate
+S013,Machine Learning,88,54,58,180,69,47,AI,Advanced
+S009,Python,50,42,98,62,82,20,Programming,Beginner
+S044,Statistics,98,66,86,147,52,17,Analytics,Advanced
+S109,Big Data,45,71,96,188,66,36,Engineering,Beginner
+S102,Machine Learning,82,48,68,188,63,37,AI,Advanced
+S138,Power BI,55,78,82,137,99,29,Visualization,Beginner
+S116,Git,65,63,71,101,49,14,Tools,Intermediate
+S095,Machine Learning,73,58,83,69,74,31,AI,Intermediate
+S076,Linux,96,52,63,64,54,54,Tools,Advanced
+S135,Machine Learning,58,56,73,100,81,44,AI,Beginner
+S117,NLP,78,74,37,11,63,46,AI,Intermediate
+S090,Linux,55,58,66,28,72,11,Tools,Beginner
+S059,Tableau,91,81,44,96,91,25,Visualization,Advanced
+S069,Big Data,54,59,76,97,81,53,Engineering,Beginner
+S006,Git,59,90,93,129,98,32,Tools,Beginner
+S034,Tableau,65,44,83,82,82,36,Visualization,Intermediate
+S117,Python,77,50,90,179,80,40,Programming,Intermediate
+S009,Python,77,87,34,91,45,44,Programming,Intermediate
+S080,PyTorch,57,60,69,17,76,57,AI,Beginner
+S024,Excel,94,100,91,105,77,57,Analytics,Advanced
+S075,Machine Learning,43,96,70,153,35,52,AI,Beginner
+S124,PyTorch,87,87,78,17,71,34,AI,Advanced
+S140,Linux,65,80,38,167,35,23,Tools,Intermediate
+S145,Computer Vision,46,84,97,95,71,30,AI,Beginner
+S077,Tableau,73,50,48,28,59,59,Visualization,Intermediate
+S055,Deep Learning,95,61,94,176,58,19,AI,Advanced
+S023,Data Engineering,72,94,86,67,82,57,Engineering,Intermediate
+S086,NumPy,46,74,56,113,92,37,Programming,Beginner
+S119,Excel,40,58,38,18,76,35,Analytics,Beginner
+S027,Python,50,82,80,46,98,56,Programming,Beginner
+S035,Data Engineering,99,80,85,46,96,46,Engineering,Advanced
+S003,MLOps,81,94,93,156,60,6,Engineering,Advanced
+S069,Statistics,48,95,79,51,39,42,Analytics,Beginner
+S043,TensorFlow,97,92,95,30,31,45,AI,Advanced
+S143,Excel,90,45,98,19,87,28,Analytics,Advanced
+S005,Big Data,69,61,30,109,34,20,Engineering,Intermediate
+S104,NumPy,92,90,82,14,62,23,Programming,Advanced
+S030,Data Engineering,50,85,58,119,50,37,Engineering,Beginner
+S118,Machine Learning,48,55,54,71,85,58,AI,Beginner
+S135,Deep Learning,55,75,38,108,78,9,AI,Beginner
+S018,Deep Learning,81,52,71,197,51,44,AI,Advanced
+S053,Tableau,56,93,92,117,67,39,Visualization,Beginner
+S009,Machine Learning,77,75,53,134,31,13,AI,Intermediate
+S117,Deep Learning,68,61,45,187,100,12,AI,Intermediate
+S028,Big Data,73,57,71,163,50,32,Engineering,Intermediate
+S002,Pandas,87,49,76,30,87,11,Programming,Advanced
+S067,Data Engineering,65,97,49,185,98,13,Engineering,Intermediate
+S043,Data Engineering,59,57,54,46,98,15,Engineering,Beginner
+S005,Azure,71,69,53,95,61,19,Cloud,Intermediate
+S088,Deep Learning,96,41,95,143,42,8,AI,Advanced
+S031,Big Data,71,43,71,102,39,5,Engineering,Intermediate
+S086,Statistics,55,77,47,7,58,50,Analytics,Beginner
+S059,PyTorch,53,91,70,156,49,5,AI,Beginner
+S057,Git,82,58,62,134,54,56,Tools,Advanced
+S134,Deep Learning,49,48,90,196,46,45,AI,Beginner
+S129,PyTorch,69,88,63,146,45,59,AI,Intermediate
+S051,Git,66,40,45,5,51,60,Tools,Intermediate
+S135,Tableau,100,54,53,5,57,55,Visualization,Advanced
+S119,Computer Vision,95,91,100,70,96,50,AI,Advanced
+S032,Pandas,47,79,85,29,47,5,Programming,Beginner
+S021,Tableau,80,61,35,34,34,5,Visualization,Advanced
+S051,Git,48,89,41,69,68,60,Tools,Beginner
+S042,Computer Vision,61,62,50,35,62,12,AI,Intermediate
+S104,Data Visualization,58,95,34,144,63,42,Visualization,Beginner
+S004,Linux,95,74,49,182,57,26,Tools,Advanced
+S141,Deep Learning,68,42,100,100,39,20,AI,Intermediate
+S022,Python,90,99,87,14,85,47,Programming,Advanced
+S086,Pandas,61,51,41,88,54,45,Programming,Intermediate
+S105,Excel,47,88,45,15,49,33,Analytics,Beginner
+S085,Computer Vision,80,54,57,176,68,24,AI,Advanced
+S006,Git,84,61,38,18,95,22,Tools,Advanced
+S140,Statistics,73,73,32,123,30,47,Analytics,Intermediate
+S020,Pandas,72,88,71,113,74,46,Programming,Intermediate
+S021,Computer Vision,49,75,58,177,86,19,AI,Beginner
+S064,TensorFlow,72,89,78,96,58,12,AI,Intermediate
+S088,Data Engineering,53,56,91,193,45,36,Engineering,Beginner
+S131,AWS,98,73,34,150,36,43,Cloud,Advanced
+S067,Data Engineering,54,61,100,153,57,34,Engineering,Beginner
+S052,Data Visualization,46,76,82,30,42,45,Visualization,Beginner
+S096,Tableau,79,80,32,55,85,18,Visualization,Intermediate
+S079,Pandas,51,74,84,113,59,11,Programming,Beginner
+S061,Python,54,42,53,191,85,47,Programming,Beginner
+S029,AWS,85,60,61,79,47,9,Cloud,Advanced
+S119,Data Engineering,62,58,47,163,50,57,Engineering,Intermediate
+S049,AWS,84,91,100,40,87,25,Cloud,Advanced
+S139,MLOps,53,42,87,25,93,40,Engineering,Beginner
+S089,Big Data,97,44,75,173,78,7,Engineering,Advanced
+S001,Excel,89,88,95,159,66,40,Analytics,Advanced
+S043,TensorFlow,58,71,67,175,72,19,AI,Beginner
+S032,Pandas,94,100,74,67,57,54,Programming,Advanced
+S021,Tableau,57,86,92,55,74,46,Visualization,Beginner
+S052,Computer Vision,82,77,68,198,100,45,AI,Advanced
+S015,NLP,99,85,54,56,45,46,AI,Advanced
+S142,Data Engineering,42,63,93,46,97,40,Engineering,Beginner
+S087,Python,65,75,42,27,81,58,Programming,Intermediate
+S090,AWS,91,66,97,182,73,40,Cloud,Advanced
+S100,NumPy,82,48,73,160,74,26,Programming,Advanced
+S042,Power BI,77,64,69,127,81,18,Visualization,Intermediate
+S101,Data Engineering,100,90,54,49,68,57,Engineering,Advanced
+S119,Python,91,94,79,116,64,19,Programming,Advanced
+S095,Pandas,69,46,96,193,78,47,Programming,Intermediate
+S120,NumPy,59,78,83,71,53,9,Programming,Beginner
+S133,NLP,89,100,44,84,91,36,AI,Advanced
+S062,Excel,43,60,34,116,68,13,Analytics,Beginner
+S035,SQL,96,48,86,29,37,12,Database,Advanced
+S059,Statistics,92,65,89,143,30,11,Analytics,Advanced
+S003,PyTorch,47,91,74,105,49,26,AI,Beginner
+S103,Linux,40,46,42,13,65,35,Tools,Beginner
+S133,Deep Learning,54,92,99,108,85,32,AI,Beginner
+S108,Statistics,95,52,96,153,85,42,Analytics,Advanced
+S124,Machine Learning,94,92,100,82,60,34,AI,Advanced
+S115,PyTorch,44,68,73,30,49,43,AI,Beginner
+S044,Azure,63,79,81,126,66,52,Cloud,Intermediate
+S034,NLP,70,98,58,177,92,23,AI,Intermediate
+S148,Pandas,67,44,90,96,55,48,Programming,Intermediate
+S134,Data Visualization,68,64,66,116,86,39,Visualization,Intermediate
+S138,NLP,44,78,99,5,73,28,AI,Beginner
+S104,Computer Vision,93,51,61,115,63,54,AI,Advanced
+S047,Git,71,46,69,97,61,26,Tools,Intermediate
+S089,MLOps,96,74,51,176,75,41,Engineering,Advanced
+S054,Data Engineering,41,43,62,131,33,42,Engineering,Beginner
+S033,Computer Vision,54,79,57,129,50,51,AI,Beginner
+S118,AWS,44,48,75,195,49,30,Cloud,Beginner
+S022,Data Engineering,99,75,96,69,52,52,Engineering,Advanced
+S125,SQL,55,86,35,161,39,41,Database,Beginner
+S064,MLOps,62,53,50,121,98,33,Engineering,Intermediate
+S050,Python,43,62,71,131,47,56,Programming,Beginner
+S014,Tableau,75,81,70,8,75,51,Visualization,Intermediate
+S066,Big Data,89,74,90,192,100,51,Engineering,Advanced
+S037,Tableau,49,61,66,107,68,24,Visualization,Beginner
+S062,NLP,64,83,60,36,46,8,AI,Intermediate
+S074,SQL,62,83,67,133,65,24,Database,Intermediate
+S102,Computer Vision,66,50,39,170,66,25,AI,Intermediate
+S074,Excel,46,41,52,113,32,37,Analytics,Beginner
+S032,NLP,64,82,71,37,91,26,AI,Intermediate
+S059,Machine Learning,59,92,75,122,65,32,AI,Beginner
+S124,Excel,46,64,40,152,61,55,Analytics,Beginner
+S077,Computer Vision,57,95,54,166,87,26,AI,Beginner
+S121,Data Engineering,99,41,96,96,32,6,Engineering,Advanced
+S094,TensorFlow,74,84,88,22,94,54,AI,Intermediate
+S047,Power BI,77,51,52,46,82,47,Visualization,Intermediate
+S142,Tableau,52,63,61,95,58,28,Visualization,Beginner
+S120,Power BI,42,74,90,86,98,53,Visualization,Beginner
+S056,Statistics,52,66,50,50,51,5,Analytics,Beginner
+S130,Python,47,76,70,88,85,20,Programming,Beginner
+S009,Machine Learning,43,74,91,136,99,29,AI,Beginner
+S028,Machine Learning,93,64,75,74,45,43,AI,Advanced
+S042,Power BI,72,100,59,126,59,16,Visualization,Intermediate
+S035,Git,45,94,66,153,79,29,Tools,Beginner
+S032,Machine Learning,76,45,62,124,71,25,AI,Intermediate
+S025,Machine Learning,70,85,68,15,66,44,AI,Intermediate
+S120,NLP,81,96,72,166,68,24,AI,Advanced
+S071,Excel,46,69,31,39,55,25,Analytics,Beginner
+S086,Git,83,93,35,98,82,12,Tools,Advanced
+S099,AWS,53,99,83,55,80,30,Cloud,Beginner
+S097,Statistics,82,78,47,88,51,37,Analytics,Advanced
+S085,NumPy,47,81,96,54,83,49,Programming,Beginner
+S017,Power BI,55,60,74,132,73,28,Visualization,Beginner
+S015,Machine Learning,43,48,88,88,51,15,AI,Beginner
+S133,Excel,48,63,83,179,73,27,Analytics,Beginner
+S112,Azure,85,65,79,125,33,18,Cloud,Advanced
+S014,Azure,78,58,61,196,67,18,Cloud,Intermediate
+S115,NLP,63,44,35,29,66,55,AI,Intermediate
+S143,TensorFlow,78,90,56,14,73,43,AI,Intermediate
+S055,TensorFlow,86,74,75,26,78,36,AI,Advanced
+S074,MLOps,69,71,79,64,81,47,Engineering,Intermediate
+S118,Python,93,40,57,59,77,27,Programming,Advanced
+S083,Machine Learning,59,57,67,106,40,43,AI,Beginner
+S128,Python,96,73,38,99,89,46,Programming,Advanced
+S080,Excel,96,69,80,135,90,55,Analytics,Advanced
+S021,Machine Learning,82,45,34,148,86,53,AI,Advanced
+S008,MLOps,45,49,86,154,93,42,Engineering,Beginner
+S052,NLP,63,73,85,111,43,18,AI,Intermediate
+S037,Machine Learning,73,100,92,147,55,29,AI,Intermediate
+S005,Computer Vision,50,51,31,168,40,41,AI,Beginner
+S140,Computer Vision,66,44,86,71,87,36,AI,Intermediate
+S041,TensorFlow,99,86,52,111,31,21,AI,Advanced
+S119,Statistics,85,52,69,92,81,44,Analytics,Advanced
+S042,PyTorch,71,63,93,190,47,31,AI,Intermediate
+S005,Big Data,87,72,59,142,43,30,Engineering,Advanced
+S017,AWS,93,47,30,192,92,54,Cloud,Advanced
+S104,NLP,94,68,36,136,31,42,AI,Advanced
+S115,Computer Vision,89,85,53,173,51,39,AI,Advanced
+S109,Tableau,65,43,85,8,98,46,Visualization,Intermediate
+S038,Statistics,47,66,79,22,49,54,Analytics,Beginner
+S147,Big Data,79,56,97,167,55,26,Engineering,Intermediate
+S008,PyTorch,100,49,70,12,95,13,AI,Advanced
+S075,NLP,42,80,39,148,91,30,AI,Beginner
+S007,Data Visualization,80,95,76,14,92,16,Visualization,Advanced
+S066,Data Engineering,60,48,85,70,41,38,Engineering,Intermediate
+S090,Azure,70,96,65,76,44,25,Cloud,Intermediate
+S100,Power BI,43,57,85,183,36,25,Visualization,Beginner
+S057,PyTorch,68,54,89,14,100,47,AI,Intermediate
+S146,MLOps,53,42,93,191,100,16,Engineering,Beginner
+S081,Machine Learning,99,91,56,199,89,10,AI,Advanced
+S125,Computer Vision,76,77,73,145,92,60,AI,Intermediate
+S009,Power BI,63,59,62,97,44,40,Visualization,Intermediate
+S020,Statistics,51,61,44,141,68,35,Analytics,Beginner
+S087,Linux,75,46,87,143,93,42,Tools,Intermediate
+S049,Azure,75,81,49,149,61,41,Cloud,Intermediate
+S015,Computer Vision,52,77,86,142,36,53,AI,Beginner
+S083,Data Visualization,73,95,73,106,57,33,Visualization,Intermediate
+S032,Big Data,67,73,52,193,49,33,Engineering,Intermediate
+S015,Big Data,64,97,98,39,53,12,Engineering,Intermediate
+S045,TensorFlow,44,95,50,63,45,9,AI,Beginner
+S144,SQL,86,41,92,6,30,14,Database,Advanced
+S078,Data Visualization,72,59,37,192,73,15,Visualization,Intermediate
+S031,Linux,71,69,56,26,49,35,Tools,Intermediate
+S052,Linux,94,86,70,174,88,58,Tools,Advanced
+S002,Excel,65,69,100,125,31,8,Analytics,Intermediate
+S147,TensorFlow,61,56,85,169,52,35,AI,Intermediate
+S078,Data Engineering,75,79,57,16,50,42,Engineering,Intermediate
+S091,Deep Learning,41,83,37,148,65,32,AI,Beginner
+S087,Big Data,52,94,58,120,92,27,Engineering,Beginner
+S085,Big Data,75,90,49,142,39,60,Engineering,Intermediate
+S019,Statistics,91,50,70,149,52,33,Analytics,Advanced
+S058,Data Visualization,97,40,76,71,81,52,Visualization,Advanced
+S129,Azure,50,55,90,85,86,59,Cloud,Beginner
+S083,MLOps,84,92,81,91,47,47,Engineering,Advanced
+S095,Tableau,65,65,80,96,100,11,Visualization,Intermediate
+S093,Deep Learning,92,58,47,168,46,55,AI,Advanced
+S047,SQL,78,49,58,160,89,37,Database,Intermediate
+S150,Machine Learning,53,84,79,180,88,20,AI,Beginner
+S079,Big Data,56,54,88,27,54,32,Engineering,Beginner
+S002,Machine Learning,52,94,68,128,67,21,AI,Beginner
+S027,Tableau,44,62,73,161,85,52,Visualization,Beginner
+S079,Data Visualization,59,90,32,74,31,33,Visualization,Beginner
+S102,NumPy,78,75,89,111,80,20,Programming,Intermediate
+S036,Machine Learning,48,87,81,79,43,47,AI,Beginner
+S105,Data Engineering,69,87,81,30,78,40,Engineering,Intermediate
+S007,PyTorch,44,84,37,27,62,34,AI,Beginner
+S021,Computer Vision,95,98,41,167,72,43,AI,Advanced
+S018,MLOps,93,51,62,118,100,39,Engineering,Advanced
+S137,Linux,43,46,48,84,38,48,Tools,Beginner
+S101,Power BI,73,46,48,72,58,6,Visualization,Intermediate
+S061,Azure,40,48,49,187,71,54,Cloud,Beginner
+S012,Deep Learning,87,91,38,95,33,35,AI,Advanced
+S105,Git,55,91,67,51,83,27,Tools,Beginner
+S135,AWS,62,57,52,22,55,35,Cloud,Intermediate
+S100,TensorFlow,79,80,54,66,91,10,AI,Intermediate
+S147,Machine Learning,80,99,48,35,49,31,AI,Advanced
+S099,Machine Learning,92,73,55,134,94,43,AI,Advanced
+S089,Data Visualization,66,69,71,153,89,19,Visualization,Intermediate
+S132,Pandas,45,90,98,153,36,53,Programming,Beginner
+S071,Data Engineering,54,90,99,189,85,13,Engineering,Beginner
+S097,PyTorch,58,56,60,46,94,43,AI,Beginner
+S114,Linux,99,40,95,159,39,16,Tools,Advanced
+S088,PyTorch,63,72,76,80,45,42,AI,Intermediate
+S014,Big Data,75,96,46,78,87,17,Engineering,Intermediate
+S146,Computer Vision,80,56,77,57,46,17,AI,Advanced
+S112,Tableau,50,86,68,159,30,27,Visualization,Beginner
+S128,Linux,75,68,44,86,41,51,Tools,Intermediate
+S136,TensorFlow,68,54,94,194,49,45,AI,Intermediate
+S102,Python,67,50,32,25,84,22,Programming,Intermediate
+S058,Computer Vision,87,65,69,166,52,24,AI,Advanced
+S076,Excel,41,72,80,96,65,44,Analytics,Beginner
+S018,Deep Learning,90,40,35,162,49,26,AI,Advanced
+S005,Computer Vision,100,62,86,61,82,29,AI,Advanced
+S089,Power BI,57,50,48,41,68,52,Visualization,Beginner
+S117,SQL,47,89,83,132,40,9,Database,Beginner
+S097,Azure,76,40,76,150,64,25,Cloud,Intermediate
+S102,AWS,47,86,80,78,74,17,Cloud,Beginner
+S093,Git,45,42,97,13,79,24,Tools,Beginner
+S048,Data Engineering,57,98,89,28,93,18,Engineering,Beginner
+S069,MLOps,64,40,76,107,78,14,Engineering,Intermediate
+S023,Statistics,49,74,84,126,69,19,Analytics,Beginner
+S007,Deep Learning,87,45,82,199,83,60,AI,Advanced
+S047,NumPy,58,100,98,34,94,23,Programming,Beginner
+S147,NLP,81,60,72,147,31,47,AI,Advanced
+S083,Tableau,58,99,89,29,40,27,Visualization,Beginner
+S073,MLOps,59,88,96,90,48,40,Engineering,Beginner
+S048,Deep Learning,43,80,73,113,87,45,AI,Beginner
+S101,NLP,53,84,55,39,54,27,AI,Beginner
+S027,Linux,80,67,79,106,56,52,Tools,Advanced
+S080,Statistics,100,41,48,33,41,7,Analytics,Advanced
+S041,AWS,57,62,100,187,44,8,Cloud,Beginner
+S007,MLOps,53,92,40,48,84,24,Engineering,Beginner
+S146,NumPy,89,75,61,192,97,10,Programming,Advanced
+S094,TensorFlow,55,41,98,25,92,60,AI,Beginner
+S135,Git,82,84,84,32,96,44,Tools,Advanced
+S093,Python,86,96,83,109,33,13,Programming,Advanced
+S033,Power BI,52,44,67,148,59,50,Visualization,Beginner
+S074,Linux,87,85,48,14,42,45,Tools,Advanced
+S109,NLP,84,99,91,29,87,19,AI,Advanced
+S075,Data Visualization,80,94,83,183,86,43,Visualization,Advanced
+S022,Data Visualization,73,73,99,47,34,18,Visualization,Intermediate
+S046,Machine Learning,48,77,57,112,75,14,AI,Beginner
+S131,Machine Learning,98,48,92,174,31,17,AI,Advanced
+S111,SQL,46,81,47,61,87,28,Database,Beginner
+S144,Statistics,58,40,73,9,34,25,Analytics,Beginner
+S017,Data Visualization,73,92,41,78,56,33,Visualization,Intermediate
+S094,NLP,97,49,32,24,36,19,AI,Advanced
+S057,NLP,57,59,49,88,49,38,AI,Beginner
+S046,Python,55,89,97,78,61,60,Programming,Beginner
+S109,Computer Vision,67,86,39,196,39,18,AI,Intermediate
+S017,NumPy,52,53,38,118,41,46,Programming,Beginner
+S066,Power BI,55,85,67,191,97,35,Visualization,Beginner
+S061,Data Engineering,82,65,50,98,56,54,Engineering,Advanced
+S080,Pandas,77,96,75,134,32,29,Programming,Intermediate
+S045,Git,98,47,41,163,100,59,Tools,Advanced
+S149,Machine Learning,51,40,55,134,53,50,AI,Beginner
+S137,TensorFlow,84,95,42,163,78,49,AI,Advanced
+S106,TensorFlow,90,86,56,194,59,8,AI,Advanced
+S123,Data Visualization,72,77,79,39,62,34,Visualization,Intermediate
+S080,Power BI,63,88,75,66,88,44,Visualization,Intermediate
+S142,MLOps,68,66,91,46,48,21,Engineering,Intermediate
+S039,MLOps,49,82,66,22,30,47,Engineering,Beginner
+S100,Computer Vision,70,59,51,91,85,12,AI,Intermediate
+S141,Linux,79,73,34,183,56,26,Tools,Intermediate
+S085,Big Data,67,50,86,190,33,5,Engineering,Intermediate
+S053,Machine Learning,90,73,94,77,68,11,AI,Advanced
+S012,Python,65,72,43,83,48,51,Programming,Intermediate
+S076,PyTorch,63,68,58,171,36,22,AI,Intermediate
+S112,Data Visualization,94,70,62,23,63,13,Visualization,Advanced
+S118,AWS,74,62,59,104,67,45,Cloud,Intermediate
+S080,Data Visualization,65,90,87,7,51,6,Visualization,Intermediate
+S115,Linux,88,52,63,34,57,56,Tools,Advanced
+S121,Data Visualization,72,93,89,112,45,59,Visualization,Intermediate
+S114,Git,100,99,53,111,64,53,Tools,Advanced
+S117,TensorFlow,64,54,66,32,55,52,AI,Intermediate
+S140,NLP,69,59,95,19,73,30,AI,Intermediate
+S107,AWS,89,48,44,85,77,17,Cloud,Advanced
+S067,Tableau,87,90,39,191,88,28,Visualization,Advanced
+S103,AWS,99,86,58,118,36,14,Cloud,Advanced
+S129,AWS,87,87,86,170,37,34,Cloud,Advanced
+S128,AWS,66,73,63,88,72,60,Cloud,Intermediate
+S100,Linux,80,69,60,52,100,23,Tools,Advanced
+S017,Big Data,99,66,97,112,62,38,Engineering,Advanced
+S014,Data Visualization,77,63,73,16,78,33,Visualization,Intermediate
+S020,NumPy,86,87,57,156,51,15,Programming,Advanced
+S105,NumPy,71,59,85,111,73,36,Programming,Intermediate
+S049,Pandas,82,42,37,196,58,22,Programming,Advanced
+S108,Machine Learning,96,79,36,63,93,54,AI,Advanced
+S121,PyTorch,95,92,92,152,38,14,AI,Advanced
+S065,Tableau,68,57,83,41,34,51,Visualization,Intermediate
+S064,Big Data,79,94,67,124,63,47,Engineering,Intermediate
+S056,Big Data,44,64,57,192,45,50,Engineering,Beginner
+S035,Azure,69,80,76,46,57,28,Cloud,Intermediate
+S130,Linux,92,54,78,121,87,42,Tools,Advanced
+S056,Git,98,67,88,139,88,8,Tools,Advanced
+S061,Azure,41,89,41,185,96,5,Cloud,Beginner
+S016,Statistics,89,53,45,95,32,52,Analytics,Advanced
+S002,Data Engineering,72,73,86,130,98,13,Engineering,Intermediate
+S030,Deep Learning,63,51,73,99,70,33,AI,Intermediate
+S063,NLP,71,91,44,195,100,33,AI,Intermediate
+S050,Data Visualization,97,57,57,175,55,26,Visualization,Advanced
+S134,AWS,56,54,72,116,37,30,Cloud,Beginner
+S040,Excel,43,48,66,122,76,21,Analytics,Beginner
+S070,NumPy,74,80,32,16,44,41,Programming,Intermediate
+S125,Pandas,93,97,48,42,82,10,Programming,Advanced
+S119,Git,40,79,94,9,68,42,Tools,Beginner
+S015,MLOps,60,91,94,70,80,32,Engineering,Intermediate
+S014,NLP,94,41,46,30,47,57,AI,Advanced
+S112,Machine Learning,94,89,42,140,43,43,AI,Advanced
+S038,AWS,40,69,54,107,36,60,Cloud,Beginner
+S051,Data Visualization,49,97,79,144,87,8,Visualization,Beginner
+S049,Power BI,81,78,33,97,83,54,Visualization,Advanced
+S005,Data Engineering,59,64,45,117,42,8,Engineering,Beginner
+S031,Python,92,100,36,70,84,50,Programming,Advanced
+S044,Excel,61,80,80,192,96,41,Analytics,Intermediate
+S109,Deep Learning,49,50,70,89,77,60,AI,Beginner
+S044,Azure,60,81,68,89,36,60,Cloud,Intermediate
+S148,MLOps,48,91,73,170,81,37,Engineering,Beginner
+S075,Computer Vision,48,69,43,83,80,12,AI,Beginner
+S045,Git,89,69,85,31,96,37,Tools,Advanced
+S062,Python,43,56,37,92,66,59,Programming,Beginner
+S139,Data Visualization,51,62,55,182,70,16,Visualization,Beginner
+S117,Statistics,55,83,46,71,73,35,Analytics,Beginner
+S090,NumPy,43,89,62,22,46,53,Programming,Beginner
+S028,Data Visualization,64,74,54,71,89,40,Visualization,Intermediate
+S048,Data Engineering,92,96,73,195,35,28,Engineering,Advanced
+S114,Machine Learning,43,53,100,126,40,7,AI,Beginner
+S142,Machine Learning,91,88,78,44,94,9,AI,Advanced
+S110,Git,60,73,83,37,80,22,Tools,Intermediate
+S025,Statistics,62,61,72,166,64,50,Analytics,Intermediate
+S121,AWS,65,67,91,128,90,24,Cloud,Intermediate
+S135,NumPy,70,70,83,167,40,7,Programming,Intermediate
+S009,Big Data,99,47,67,129,37,19,Engineering,Advanced
+S038,Statistics,62,51,91,44,81,52,Analytics,Intermediate
+S038,Linux,45,55,38,182,72,14,Tools,Beginner
+S011,TensorFlow,87,51,96,76,30,54,AI,Advanced
+S016,Statistics,46,94,80,27,46,36,Analytics,Beginner
+S038,Machine Learning,75,46,34,12,62,44,AI,Intermediate
+S039,SQL,55,78,38,176,98,5,Database,Beginner
+S003,Pandas,64,66,97,37,48,21,Programming,Intermediate
+S125,Big Data,43,50,63,177,54,34,Engineering,Beginner
+S021,NumPy,91,41,45,171,32,42,Programming,Advanced
+S149,AWS,41,49,53,104,47,33,Cloud,Beginner
+S087,Power BI,74,40,51,15,34,59,Visualization,Intermediate
+S109,MLOps,97,46,94,56,94,26,Engineering,Advanced
+S059,Python,42,53,75,108,49,40,Programming,Beginner
+S091,NLP,71,76,48,170,79,53,AI,Intermediate
+S147,Excel,78,81,32,154,31,54,Analytics,Intermediate
+S091,AWS,71,78,93,140,87,58,Cloud,Intermediate
+S107,MLOps,45,57,92,143,64,49,Engineering,Beginner
+S147,Tableau,98,72,97,129,42,35,Visualization,Advanced
+S030,Linux,56,45,67,93,59,42,Tools,Beginner
+S093,Power BI,86,62,41,172,36,28,Visualization,Advanced
+S040,Machine Learning,54,79,42,28,46,47,AI,Beginner
+S069,Data Visualization,92,58,82,99,76,45,Visualization,Advanced
+S104,MLOps,61,51,45,86,31,52,Engineering,Intermediate
+S008,Git,41,60,58,137,32,34,Tools,Beginner
+S108,AWS,57,84,82,177,89,48,Cloud,Beginner
+S093,Deep Learning,40,49,74,95,41,41,AI,Beginner
+S088,Tableau,67,66,79,82,83,14,Visualization,Intermediate
+S141,Tableau,82,77,61,160,31,11,Visualization,Advanced
+S110,Tableau,70,76,40,102,44,10,Visualization,Intermediate
+S045,SQL,79,52,54,96,71,23,Database,Intermediate
+S020,Statistics,84,67,58,163,61,41,Analytics,Advanced
+S011,Big Data,90,49,37,153,96,44,Engineering,Advanced
+S100,Azure,42,50,84,138,97,29,Cloud,Beginner
+S006,Big Data,85,87,35,189,49,44,Engineering,Advanced
+S105,Machine Learning,88,67,30,47,100,57,AI,Advanced
+S076,NLP,74,78,83,138,100,53,AI,Intermediate
+S101,Data Engineering,58,76,66,105,70,33,Engineering,Beginner
+S048,Deep Learning,88,68,92,17,30,7,AI,Advanced
+S150,Statistics,68,72,91,143,88,22,Analytics,Intermediate
+S104,Python,84,71,67,56,36,26,Programming,Advanced
+S143,Machine Learning,93,58,65,51,78,6,AI,Advanced
+S023,Pandas,69,77,99,128,46,11,Programming,Intermediate
+S075,Deep Learning,43,86,76,37,78,40,AI,Beginner
+S085,Power BI,92,90,49,43,43,35,Visualization,Advanced
+S062,Git,68,82,34,56,36,7,Tools,Intermediate
+S035,TensorFlow,58,72,73,13,61,32,AI,Beginner
+S046,MLOps,66,41,35,168,72,7,Engineering,Intermediate
+S136,Linux,79,68,96,33,94,21,Tools,Intermediate
+S089,Pandas,55,99,51,32,41,16,Programming,Beginner
+S021,AWS,64,49,59,42,73,60,Cloud,Intermediate
+S057,AWS,53,73,74,159,81,42,Cloud,Beginner
+S048,TensorFlow,47,94,50,80,100,46,AI,Beginner
+S083,Linux,93,75,100,18,50,37,Tools,Advanced
+S120,Data Engineering,93,61,85,44,76,28,Engineering,Advanced
+S146,Pandas,64,47,82,74,100,8,Programming,Intermediate
+S017,Deep Learning,81,70,57,68,36,29,AI,Advanced
+S083,Machine Learning,58,79,74,117,67,15,AI,Beginner
+S139,Data Engineering,70,40,82,64,31,59,Engineering,Intermediate
+S131,NLP,63,79,71,76,55,50,AI,Intermediate
+S079,NLP,68,87,40,180,64,5,AI,Intermediate
+S031,Tableau,44,92,30,16,78,41,Visualization,Beginner
+S014,Big Data,44,52,37,151,57,16,Engineering,Beginner
+S087,Big Data,70,66,52,69,57,27,Engineering,Intermediate
+S109,Computer Vision,66,85,94,150,82,16,AI,Intermediate
+S007,TensorFlow,64,84,63,49,80,14,AI,Intermediate
+S146,AWS,55,96,71,101,30,47,Cloud,Beginner
+S060,SQL,42,87,71,125,31,48,Database,Beginner
+S134,TensorFlow,53,41,88,8,42,9,AI,Beginner
+S057,Power BI,93,46,83,140,45,56,Visualization,Advanced
+S002,PyTorch,77,49,60,178,34,18,AI,Intermediate
+S031,MLOps,55,41,71,149,99,19,Engineering,Beginner
+S043,Data Engineering,79,71,56,112,88,56,Engineering,Intermediate
+S020,Deep Learning,51,83,32,85,87,41,AI,Beginner
+S010,Statistics,86,43,83,161,43,46,Analytics,Advanced
+S115,PyTorch,72,92,95,103,84,31,AI,Intermediate
+S107,PyTorch,92,66,43,108,78,12,AI,Advanced
+S036,Data Visualization,43,82,99,31,30,31,Visualization,Beginner
+S088,Python,56,97,85,193,55,44,Programming,Beginner
+S146,Machine Learning,77,46,33,119,48,20,AI,Intermediate
+S143,Big Data,82,76,36,25,83,19,Engineering,Advanced
+S037,Git,84,96,79,30,61,10,Tools,Advanced
+S071,Big Data,91,90,59,98,98,42,Engineering,Advanced
+S013,Python,78,89,87,167,85,24,Programming,Intermediate
+S082,TensorFlow,88,66,61,37,64,23,AI,Advanced
+S115,Git,63,97,40,67,30,26,Tools,Intermediate
+S005,Git,63,94,44,18,100,49,Tools,Intermediate
+S081,NumPy,45,56,69,162,47,57,Programming,Beginner
+S087,Pandas,84,49,70,60,57,49,Programming,Advanced
+S020,Linux,72,54,44,72,45,55,Tools,Intermediate
+S013,Python,90,54,45,149,56,17,Programming,Advanced
+S060,PyTorch,40,75,71,80,92,11,AI,Beginner
+S046,Git,44,70,84,125,78,15,Tools,Beginner
+S024,NLP,61,58,31,113,60,21,AI,Intermediate
+S094,Data Visualization,56,95,53,84,34,35,Visualization,Beginner
+S113,NLP,56,52,41,14,94,48,AI,Beginner
+S051,TensorFlow,86,75,50,8,77,53,AI,Advanced
+S037,Data Visualization,68,66,32,76,92,25,Visualization,Intermediate
+S089,Tableau,49,41,39,98,98,27,Visualization,Beginner
+S144,Machine Learning,97,93,37,105,97,40,AI,Advanced
+S046,Machine Learning,53,46,41,198,96,12,AI,Beginner
+S130,TensorFlow,46,95,35,108,36,29,AI,Beginner
+S045,PyTorch,92,61,66,76,100,16,AI,Advanced
+S119,Big Data,47,67,55,167,40,53,Engineering,Beginner
+S134,Data Engineering,93,41,52,191,82,60,Engineering,Advanced
+S120,NLP,63,65,54,134,32,33,AI,Intermediate
+S135,Pandas,76,86,40,114,38,30,Programming,Intermediate
+S030,Git,70,40,87,22,73,48,Tools,Intermediate
+S093,Computer Vision,61,80,75,13,77,45,AI,Intermediate
+S045,AWS,94,83,61,131,90,11,Cloud,Advanced
+S054,Git,50,71,63,49,64,25,Tools,Beginner
+S100,MLOps,87,78,89,102,30,7,Engineering,Advanced
+S110,Data Visualization,45,66,82,28,56,19,Visualization,Beginner
+S012,Statistics,71,93,52,123,80,29,Analytics,Intermediate
+S005,SQL,40,64,38,195,38,47,Database,Beginner
+S003,Deep Learning,98,46,72,136,39,47,AI,Advanced
+S061,Tableau,71,69,54,12,46,13,Visualization,Intermediate
+S085,Computer Vision,98,63,95,46,81,53,AI,Advanced
+S036,Git,59,70,75,173,63,19,Tools,Beginner
+S105,Git,41,90,58,181,74,19,Tools,Beginner
+S039,Tableau,94,74,32,21,36,47,Visualization,Advanced
+S044,Machine Learning,74,81,56,184,52,57,AI,Intermediate
+S066,Statistics,68,42,49,164,47,46,Analytics,Intermediate
+S136,Computer Vision,46,90,92,35,56,46,AI,Beginner
+S084,SQL,41,73,45,99,68,26,Database,Beginner
+S105,Pandas,84,40,86,84,80,29,Programming,Advanced
+S106,Data Engineering,59,77,50,49,33,38,Engineering,Beginner
+S053,Machine Learning,44,100,95,192,53,41,AI,Beginner
+S135,PyTorch,42,46,67,188,75,28,AI,Beginner
+S040,Statistics,52,95,98,10,43,30,Analytics,Beginner
+S088,Tableau,51,73,79,181,48,19,Visualization,Beginner
+S091,NLP,85,44,72,71,54,28,AI,Advanced
+S064,Machine Learning,78,80,36,22,66,30,AI,Intermediate
+S066,PyTorch,86,51,76,180,46,32,AI,Advanced
+S065,Power BI,74,76,51,185,50,27,Visualization,Intermediate
+S125,Pandas,92,50,97,190,53,6,Programming,Advanced
+S096,TensorFlow,93,50,60,60,100,27,AI,Advanced
+S061,Data Visualization,96,57,64,42,37,31,Visualization,Advanced
+S072,PyTorch,98,98,69,103,66,55,AI,Advanced
+S004,Linux,97,68,36,26,44,39,Tools,Advanced
+S150,Statistics,60,63,68,128,92,42,Analytics,Intermediate
+S053,Statistics,77,82,59,118,90,22,Analytics,Intermediate
+S075,Azure,58,77,89,117,89,33,Cloud,Beginner
+S069,TensorFlow,77,50,35,185,69,48,AI,Intermediate
+S116,Linux,55,47,97,12,94,42,Tools,Beginner
+S143,Tableau,86,87,97,107,99,47,Visualization,Advanced
+S096,Computer Vision,70,41,78,69,63,14,AI,Intermediate
+S108,Power BI,68,46,39,136,77,45,Visualization,Intermediate
+S076,Deep Learning,65,51,65,7,98,54,AI,Intermediate
+S105,NumPy,45,71,57,44,30,21,Programming,Beginner
+S135,SQL,54,69,46,56,96,52,Database,Beginner
+S011,Excel,63,66,94,24,92,55,Analytics,Intermediate
+S026,Pandas,64,71,57,38,65,10,Programming,Intermediate
+S005,Tableau,69,93,91,8,95,49,Visualization,Intermediate
+S088,AWS,78,75,58,16,35,29,Cloud,Intermediate
+S070,SQL,77,42,80,83,74,27,Database,Intermediate
+S129,Pandas,69,52,64,17,87,23,Programming,Intermediate
+S008,TensorFlow,44,48,79,142,49,57,AI,Beginner
+S013,PyTorch,56,71,43,141,56,32,AI,Beginner
+S026,Tableau,82,44,51,70,77,50,Visualization,Advanced
+S076,Machine Learning,55,88,65,194,33,43,AI,Beginner
+S085,AWS,82,59,38,114,93,18,Cloud,Advanced
+S007,Big Data,42,72,98,196,98,35,Engineering,Beginner
+S111,Tableau,58,70,49,119,70,43,Visualization,Beginner
+S103,SQL,63,97,93,145,60,44,Database,Intermediate
+S115,Data Visualization,61,42,65,131,92,57,Visualization,Intermediate
+S109,NLP,95,87,97,59,33,23,AI,Advanced
+S061,Tableau,89,73,75,153,31,18,Visualization,Advanced
+S131,NLP,61,86,39,47,44,10,AI,Intermediate
+S117,Statistics,58,75,40,91,31,45,Analytics,Beginner
+S083,Big Data,64,78,47,98,63,13,Engineering,Intermediate
+S084,Computer Vision,83,68,60,134,43,13,AI,Advanced
+S038,Pandas,62,67,33,54,63,7,Programming,Intermediate
+S078,Linux,58,64,32,96,43,49,Tools,Beginner
+S045,Data Visualization,81,86,57,48,47,28,Visualization,Advanced
+S057,Data Visualization,77,66,62,65,94,44,Visualization,Intermediate
+S075,Computer Vision,61,52,39,25,37,38,AI,Intermediate
+S144,Pandas,84,79,39,57,56,11,Programming,Advanced
+S094,Python,70,68,36,177,69,60,Programming,Intermediate
+S005,Computer Vision,56,56,71,187,84,37,AI,Beginner
+S104,Pandas,53,70,46,181,99,56,Programming,Beginner
+S061,Computer Vision,84,73,53,109,46,59,AI,Advanced
+S064,Data Engineering,79,47,86,165,64,38,Engineering,Intermediate
+S107,Excel,73,80,93,183,38,25,Analytics,Intermediate
+S005,Data Visualization,45,43,62,92,44,12,Visualization,Beginner
+S079,Python,40,46,96,111,96,60,Programming,Beginner
+S135,Machine Learning,59,84,35,19,32,10,AI,Beginner
+S112,AWS,42,47,71,116,49,30,Cloud,Beginner
+S056,Deep Learning,97,77,85,91,87,22,AI,Advanced
+S059,Data Engineering,63,63,69,76,30,49,Engineering,Intermediate
+S082,NumPy,56,53,47,37,35,10,Programming,Beginner
+S021,SQL,56,60,85,17,57,15,Database,Beginner
+S062,NLP,79,73,54,78,34,21,AI,Intermediate
+S147,SQL,87,81,100,179,37,7,Database,Advanced
+S113,Azure,58,92,40,100,100,29,Cloud,Beginner
+S060,Python,74,46,68,121,75,30,Programming,Intermediate
+S107,TensorFlow,56,84,76,115,36,37,AI,Beginner
+S122,Power BI,78,94,41,64,87,6,Visualization,Intermediate
+S143,SQL,85,99,76,62,87,10,Database,Advanced
+S031,MLOps,44,77,62,88,84,43,Engineering,Beginner
+S007,Power BI,85,74,31,55,63,57,Visualization,Advanced
+S056,MLOps,60,94,38,44,32,19,Engineering,Intermediate
+S058,SQL,52,77,31,144,72,15,Database,Beginner
+S004,NLP,91,100,39,155,88,60,AI,Advanced
+S106,Tableau,46,85,59,182,73,28,Visualization,Beginner
+S140,SQL,50,88,83,71,95,26,Database,Beginner
+S066,MLOps,62,93,68,33,88,7,Engineering,Intermediate
+S066,SQL,47,87,66,168,88,59,Database,Beginner
+S088,MLOps,59,94,76,27,73,28,Engineering,Beginner
+S110,Pandas,42,55,93,175,33,7,Programming,Beginner
+S027,Big Data,76,54,30,147,69,26,Engineering,Intermediate
+S043,Deep Learning,55,42,42,200,71,60,AI,Beginner
+S135,NumPy,57,54,57,76,53,57,Programming,Beginner
+S101,Power BI,98,54,88,37,56,9,Visualization,Advanced
+S081,Git,68,87,32,160,62,30,Tools,Intermediate
+S091,Azure,90,61,61,126,50,17,Cloud,Advanced
+S132,Data Engineering,85,82,62,104,43,45,Engineering,Advanced
+S091,Deep Learning,79,48,43,32,53,48,AI,Intermediate
+S115,Pandas,96,70,72,27,80,13,Programming,Advanced
+S103,Tableau,53,70,52,102,87,34,Visualization,Beginner
+S019,PyTorch,58,82,33,160,37,53,AI,Beginner
+S055,Pandas,47,47,71,51,54,39,Programming,Beginner
+S015,NumPy,42,64,91,17,43,47,Programming,Beginner
+S087,Tableau,69,77,79,163,43,34,Visualization,Intermediate
+S080,MLOps,58,58,53,53,37,47,Engineering,Beginner
+S047,Computer Vision,63,45,81,99,78,27,AI,Intermediate
+S039,Power BI,51,62,64,135,85,38,Visualization,Beginner
+S008,AWS,84,81,65,131,62,11,Cloud,Advanced
+S055,Linux,79,48,76,117,70,30,Tools,Intermediate
+S054,Machine Learning,69,79,90,114,92,9,AI,Intermediate
+S001,Data Engineering,84,58,49,132,51,54,Engineering,Advanced
+S057,Computer Vision,79,94,72,187,53,13,AI,Intermediate
+S143,Machine Learning,73,64,91,165,67,24,AI,Intermediate
+S083,Tableau,68,68,30,123,60,38,Visualization,Intermediate
+S101,Machine Learning,83,49,88,136,49,24,AI,Advanced
+S011,Linux,67,87,49,54,97,53,Tools,Intermediate
+S066,Pandas,90,90,78,71,44,57,Programming,Advanced
+S039,NLP,85,46,58,41,84,52,AI,Advanced
+S136,PyTorch,92,88,57,120,46,55,AI,Advanced
+S136,Deep Learning,77,82,66,117,75,7,AI,Intermediate
+S072,Linux,62,64,63,41,70,8,Tools,Intermediate
+S066,Tableau,40,61,96,127,67,56,Visualization,Beginner
+S130,Pandas,82,100,90,73,67,58,Programming,Advanced
+S043,Linux,68,44,92,27,50,36,Tools,Intermediate
+S108,Linux,81,52,90,85,93,41,Tools,Advanced
+S146,Linux,58,75,87,183,69,31,Tools,Beginner
+S123,Excel,44,73,93,127,37,15,Analytics,Beginner
+S132,Machine Learning,99,100,71,160,95,32,AI,Advanced
+S062,NLP,94,92,62,121,32,36,AI,Advanced
+S141,Power BI,78,45,49,49,76,42,Visualization,Intermediate
+S043,Excel,63,60,48,185,41,36,Analytics,Intermediate
+S142,Excel,51,78,36,77,87,59,Analytics,Beginner
+S023,MLOps,48,89,97,122,69,52,Engineering,Beginner
+S050,Machine Learning,56,67,58,114,51,44,AI,Beginner
+S088,Machine Learning,52,74,98,188,77,11,AI,Beginner
+S118,Statistics,79,90,50,109,100,55,Analytics,Intermediate
+S083,Linux,46,94,74,82,86,9,Tools,Beginner
+S093,NumPy,47,52,82,183,44,29,Programming,Beginner
+S125,Computer Vision,85,83,39,175,64,37,AI,Advanced
+S145,TensorFlow,52,88,48,178,87,33,AI,Beginner
+S037,Linux,83,96,34,83,86,15,Tools,Advanced
+S108,Machine Learning,86,100,76,73,60,40,AI,Advanced
+S097,Python,40,93,89,170,72,38,Programming,Beginner
+S042,Machine Learning,48,89,62,117,40,19,AI,Beginner
+S048,SQL,44,75,94,23,48,50,Database,Beginner
+S137,Power BI,92,84,96,119,73,13,Visualization,Advanced
+S057,NLP,44,78,35,51,46,23,AI,Beginner
+S036,Data Visualization,97,88,46,40,46,9,Visualization,Advanced
+S143,Deep Learning,62,71,74,16,69,15,AI,Intermediate
+S036,Data Engineering,78,95,34,43,32,10,Engineering,Intermediate
+S057,Data Visualization,45,41,82,18,45,43,Visualization,Beginner
+S132,Pandas,71,73,51,129,30,40,Programming,Intermediate
+S038,Excel,53,40,59,108,39,39,Analytics,Beginner
+S041,NLP,94,97,90,5,99,20,AI,Advanced
+S016,Git,61,82,64,103,39,49,Tools,Intermediate
+S069,NLP,98,62,66,111,90,22,AI,Advanced
+S018,NLP,76,80,31,56,75,51,AI,Intermediate
+S070,SQL,50,73,74,120,89,36,Database,Beginner
+S099,Git,59,86,49,132,42,28,Tools,Beginner
+S010,AWS,60,96,38,184,90,22,Cloud,Intermediate
+S074,PyTorch,46,72,98,147,78,47,AI,Beginner
+S042,NLP,48,77,88,76,61,52,AI,Beginner
+S076,TensorFlow,42,80,32,14,46,58,AI,Beginner
+S084,Git,64,69,30,75,55,5,Tools,Intermediate
+S060,Azure,93,45,63,11,90,32,Cloud,Advanced
+S103,Data Engineering,55,99,61,132,100,22,Engineering,Beginner
+S085,AWS,42,41,74,139,43,31,Cloud,Beginner
+S104,Excel,84,88,63,27,79,42,Analytics,Advanced
+S128,Python,65,67,79,36,50,21,Programming,Intermediate
+S085,Azure,63,50,70,6,91,34,Cloud,Intermediate
+S122,Data Visualization,77,50,79,31,89,35,Visualization,Intermediate
+S019,Linux,100,59,91,169,62,9,Tools,Advanced
+S121,Big Data,89,76,76,72,49,19,Engineering,Advanced
+S035,Azure,63,63,55,84,33,31,Cloud,Intermediate
+S038,SQL,60,75,78,100,43,41,Database,Intermediate
+S098,Statistics,59,69,94,108,98,53,Analytics,Beginner
+S114,Git,85,60,64,143,98,16,Tools,Advanced
+S037,Pandas,48,95,35,151,61,59,Programming,Beginner
+S136,Computer Vision,78,89,94,151,47,49,AI,Intermediate
+S078,Deep Learning,73,96,59,137,62,47,AI,Intermediate
+S089,Power BI,99,44,70,180,77,30,Visualization,Advanced
+S137,Computer Vision,48,48,56,133,37,16,AI,Beginner
+S136,NLP,57,45,81,171,55,12,AI,Beginner
+S038,NumPy,47,52,92,152,58,52,Programming,Beginner
+S014,Linux,66,75,89,39,82,45,Tools,Intermediate
+S097,Big Data,84,94,40,199,95,27,Engineering,Advanced
+S128,Python,65,80,80,6,89,7,Programming,Intermediate
+S138,Deep Learning,91,73,84,196,73,57,AI,Advanced
+S085,Big Data,45,83,59,180,77,7,Engineering,Beginner
+S131,Pandas,56,45,72,95,58,26,Programming,Beginner
+S106,AWS,84,69,31,174,45,10,Cloud,Advanced
+S095,NLP,63,54,84,135,89,29,AI,Intermediate
+S044,Machine Learning,80,93,86,70,53,42,AI,Advanced
+S123,Big Data,77,64,63,162,68,49,Engineering,Intermediate
+S113,Data Engineering,96,72,75,129,100,40,Engineering,Advanced
+S069,NumPy,55,45,87,27,76,13,Programming,Beginner
+S127,Statistics,80,57,65,124,56,54,Analytics,Advanced
+S113,PyTorch,47,43,55,73,54,17,AI,Beginner
+S108,Big Data,56,78,91,112,49,14,Engineering,Beginner
+S064,Deep Learning,40,88,93,82,76,24,AI,Beginner
+S081,NumPy,79,64,48,109,90,35,Programming,Intermediate
+S052,NLP,71,66,94,137,75,31,AI,Intermediate
+S010,PyTorch,88,91,33,12,72,28,AI,Advanced
+S129,TensorFlow,93,92,46,147,41,6,AI,Advanced
+S084,Machine Learning,70,52,92,15,32,15,AI,Intermediate
+S144,SQL,87,57,46,146,91,17,Database,Advanced
+S012,Big Data,99,98,60,72,79,6,Engineering,Advanced
+S018,AWS,88,67,55,175,72,54,Cloud,Advanced
+S065,PyTorch,64,56,40,69,78,8,AI,Intermediate
+S033,Pandas,85,83,67,190,78,12,Programming,Advanced
+S017,Deep Learning,88,95,96,164,55,59,AI,Advanced
+S021,Machine Learning,100,89,32,45,55,5,AI,Advanced
+S104,Tableau,48,75,98,62,57,51,Visualization,Beginner
+S097,Deep Learning,58,74,44,185,47,32,AI,Beginner
+S055,Deep Learning,91,95,84,65,90,35,AI,Advanced
+S097,Git,40,95,67,105,43,22,Tools,Beginner
+S029,Data Engineering,99,56,51,67,44,41,Engineering,Advanced
+S051,PyTorch,94,69,60,62,48,37,AI,Advanced
+S016,PyTorch,58,49,81,145,49,21,AI,Beginner
+S077,Statistics,42,96,58,157,98,11,Analytics,Beginner
+S089,Pandas,78,56,66,70,38,14,Programming,Intermediate
+S027,Azure,75,75,49,51,83,38,Cloud,Intermediate
+S026,Git,48,92,35,169,47,57,Tools,Beginner
+S110,Data Engineering,53,48,97,187,54,13,Engineering,Beginner
+S097,AWS,43,42,58,155,34,15,Cloud,Beginner
+S104,Deep Learning,75,99,44,59,31,51,AI,Intermediate
+S029,SQL,98,81,49,135,61,44,Database,Advanced
+S025,Big Data,91,87,62,137,55,20,Engineering,Advanced
+S017,Computer Vision,47,96,49,10,62,26,AI,Beginner
+S066,Git,69,86,59,133,31,35,Tools,Intermediate
+S141,SQL,97,81,58,164,68,33,Database,Advanced
+S065,PyTorch,40,96,43,175,74,32,AI,Beginner
+S120,Computer Vision,85,83,75,171,97,44,AI,Advanced
+S006,Git,69,65,83,30,56,40,Tools,Intermediate
+S110,Excel,84,43,47,106,46,58,Analytics,Advanced
+S092,AWS,86,50,47,137,37,55,Cloud,Advanced
+S019,Python,81,55,61,9,60,54,Programming,Advanced
+S149,Machine Learning,92,50,34,6,32,25,AI,Advanced
+S042,Pandas,91,74,71,162,37,50,Programming,Advanced
+S090,Statistics,89,97,61,179,77,50,Analytics,Advanced
+S114,NLP,53,88,69,189,86,43,AI,Beginner
+S069,Tableau,92,77,83,112,59,55,Visualization,Advanced
+S046,NLP,59,69,90,11,95,22,AI,Beginner
+S074,SQL,46,71,44,195,67,17,Database,Beginner
+S125,Statistics,69,88,31,35,59,40,Analytics,Intermediate
+S014,Pandas,67,73,76,65,91,10,Programming,Intermediate
+S132,Statistics,85,100,93,200,41,58,Analytics,Advanced
+S048,Big Data,86,59,57,103,62,60,Engineering,Advanced
+S070,Pandas,71,60,34,103,47,26,Programming,Intermediate
+S010,Power BI,69,96,46,183,35,53,Visualization,Intermediate
+S076,SQL,77,54,96,56,70,20,Database,Intermediate
+S069,MLOps,72,57,75,33,44,35,Engineering,Intermediate
+S126,Linux,54,65,68,23,33,19,Tools,Beginner
+S065,NumPy,62,67,64,111,53,37,Programming,Intermediate
+S143,Power BI,75,74,81,174,93,56,Visualization,Intermediate
+S091,NumPy,62,75,34,19,81,33,Programming,Intermediate
+S118,Tableau,98,42,92,51,57,8,Visualization,Advanced
+S031,Deep Learning,63,69,34,164,94,55,AI,Intermediate
+S114,TensorFlow,48,97,63,127,75,46,AI,Beginner
+S139,SQL,100,90,46,46,91,20,Database,Advanced
+S149,Python,50,77,40,17,51,26,Programming,Beginner
+S009,NLP,73,82,48,129,49,50,AI,Intermediate
+S076,Linux,75,40,41,111,91,38,Tools,Intermediate
+S081,Deep Learning,68,85,99,53,62,37,AI,Intermediate
+S145,Pandas,61,93,46,112,79,26,Programming,Intermediate
+S002,Azure,95,43,89,105,77,7,Cloud,Advanced
+S116,Python,41,53,45,183,97,54,Programming,Beginner
+S117,Excel,71,40,30,51,74,57,Analytics,Intermediate
+S105,SQL,68,60,70,73,41,58,Database,Intermediate
+S015,Statistics,49,44,80,184,61,48,Analytics,Beginner
+S012,Computer Vision,42,63,43,85,47,39,AI,Beginner
+S027,Machine Learning,56,71,91,185,47,52,AI,Beginner
+S022,PyTorch,66,40,61,11,52,60,AI,Intermediate
+S107,Machine Learning,99,53,36,158,40,48,AI,Advanced
+S080,Excel,97,91,34,98,75,48,Analytics,Advanced
+S018,SQL,53,65,56,188,93,48,Database,Beginner
+S024,Python,58,69,49,60,44,51,Programming,Beginner
+S018,Azure,55,76,94,89,40,30,Cloud,Beginner
+S079,Azure,81,43,52,68,80,38,Cloud,Advanced
+S096,Python,97,73,61,150,36,53,Programming,Advanced
+S146,NumPy,51,68,70,97,73,7,Programming,Beginner
+S144,Power BI,69,90,47,148,59,22,Visualization,Intermediate
+S053,Computer Vision,54,65,74,6,30,25,AI,Beginner
+S081,AWS,56,43,46,126,39,14,Cloud,Beginner
+S018,Pandas,83,67,89,196,63,33,Programming,Advanced
+S006,Excel,73,46,71,173,36,11,Analytics,Intermediate
+S038,TensorFlow,79,80,34,58,85,47,AI,Intermediate
+S125,TensorFlow,96,72,40,109,100,14,AI,Advanced
+S099,Git,64,60,42,186,35,30,Tools,Intermediate
+S033,NLP,70,65,35,92,78,35,AI,Intermediate
+S127,Tableau,91,80,54,56,59,54,Visualization,Advanced
+S070,AWS,80,69,89,138,58,55,Cloud,Advanced
+S015,PyTorch,49,54,43,24,76,52,AI,Beginner
+S110,Pandas,83,65,71,163,49,43,Programming,Advanced
+S026,Python,96,98,43,136,62,6,Programming,Advanced
+S050,Machine Learning,51,53,47,74,87,10,AI,Beginner
+S029,MLOps,61,88,40,145,48,25,Engineering,Intermediate
+S126,Statistics,58,96,67,95,56,57,Analytics,Beginner
+S010,Tableau,94,56,73,144,39,18,Visualization,Advanced
+S115,Python,91,93,83,6,66,29,Programming,Advanced
+S079,Tableau,49,100,62,77,62,20,Visualization,Beginner
+S090,TensorFlow,51,100,37,152,73,53,AI,Beginner
+S137,Excel,77,46,72,154,92,27,Analytics,Intermediate
+S095,PyTorch,91,75,35,59,60,8,AI,Advanced
+S142,Machine Learning,91,67,41,102,81,45,AI,Advanced
+S033,TensorFlow,59,57,35,197,48,57,AI,Beginner
+S101,SQL,89,78,75,9,63,33,Database,Advanced
+S059,Deep Learning,41,67,64,48,75,16,AI,Beginner
+S146,Linux,98,82,83,69,57,7,Tools,Advanced
+S149,TensorFlow,73,56,60,46,74,37,AI,Intermediate
+S149,Git,58,100,88,47,64,58,Tools,Beginner
+S034,Data Engineering,40,77,33,9,83,26,Engineering,Beginner
+S015,Data Engineering,43,47,78,105,41,47,Engineering,Beginner
+S123,Big Data,52,67,61,140,95,50,Engineering,Beginner
+S028,Tableau,97,40,64,154,93,58,Visualization,Advanced
+S052,Computer Vision,66,60,55,105,57,16,AI,Intermediate
+S145,MLOps,59,62,45,148,78,29,Engineering,Beginner
+S134,Computer Vision,67,49,81,107,89,8,AI,Intermediate
+S044,Linux,68,94,72,53,79,18,Tools,Intermediate
+S124,Machine Learning,86,72,71,115,48,23,AI,Advanced
+S021,NumPy,52,90,78,184,70,52,Programming,Beginner
+S149,Pandas,93,86,44,185,38,41,Programming,Advanced
+S134,Power BI,72,44,30,126,34,22,Visualization,Intermediate
+S137,Statistics,74,81,67,44,30,43,Analytics,Intermediate
+S032,Python,63,43,53,196,47,26,Programming,Intermediate
+S102,Big Data,79,58,40,37,81,49,Engineering,Intermediate
+S039,Linux,83,90,46,200,53,40,Tools,Advanced
+S049,PyTorch,71,44,93,112,87,57,AI,Intermediate
+S140,Python,73,58,42,187,52,23,Programming,Intermediate
+S095,NumPy,53,95,63,72,75,15,Programming,Beginner
+S072,Deep Learning,45,78,70,67,81,52,AI,Beginner
+S134,TensorFlow,87,96,86,79,63,24,AI,Advanced
+S135,Excel,60,77,68,179,91,35,Analytics,Intermediate
+S048,Big Data,54,78,47,22,32,8,Engineering,Beginner
+S086,Git,82,75,57,191,55,47,Tools,Advanced
+S072,TensorFlow,83,50,39,165,88,36,AI,Advanced
+S090,NumPy,49,87,81,70,58,35,Programming,Beginner
+S058,Statistics,81,50,68,36,84,58,Analytics,Advanced
+S024,Machine Learning,72,75,77,42,90,39,AI,Intermediate
+S147,Computer Vision,91,90,60,189,94,41,AI,Advanced
+S009,AWS,84,42,98,176,43,12,Cloud,Advanced
+S033,Deep Learning,67,63,84,176,34,28,AI,Intermediate
+S002,Data Visualization,71,76,48,88,64,22,Visualization,Intermediate
+S012,Azure,57,44,47,48,94,54,Cloud,Beginner
+S106,Deep Learning,89,100,90,95,67,49,AI,Advanced
+S141,NLP,53,88,34,33,70,7,AI,Beginner
+S109,Linux,88,65,61,67,44,7,Tools,Advanced
+S028,MLOps,48,95,60,140,87,12,Engineering,Beginner
+S049,Git,79,49,100,80,60,51,Tools,Intermediate
+S021,Statistics,87,59,36,34,85,38,Analytics,Advanced
+S107,Statistics,99,41,91,54,90,39,Analytics,Advanced
+S022,TensorFlow,75,90,38,144,70,40,AI,Intermediate
+S033,PyTorch,47,46,46,130,84,25,AI,Beginner
+S051,NLP,61,72,33,31,78,36,AI,Intermediate
+S064,MLOps,56,47,54,106,45,52,Engineering,Beginner
+S045,TensorFlow,88,78,90,127,75,37,AI,Advanced
+S011,SQL,58,43,48,102,34,49,Database,Beginner
+S035,TensorFlow,47,61,37,34,34,10,AI,Beginner
+S140,PyTorch,61,52,70,12,100,30,AI,Intermediate
+S128,PyTorch,48,42,90,156,71,14,AI,Beginner
+S039,Python,82,68,46,23,58,13,Programming,Advanced
+S024,Data Visualization,51,74,97,89,48,27,Visualization,Beginner
+S055,PyTorch,81,82,89,141,79,15,AI,Advanced
+S116,SQL,93,48,78,19,98,53,Database,Advanced
+S097,Git,71,99,91,32,90,15,Tools,Intermediate
+S060,Tableau,48,86,38,195,85,35,Visualization,Beginner
+S038,NLP,83,40,39,38,85,27,AI,Advanced
+S095,Power BI,65,99,90,12,33,35,Visualization,Intermediate
+S092,Linux,74,57,52,124,34,46,Tools,Intermediate
+S052,AWS,61,47,43,158,62,14,Cloud,Intermediate
+S008,Data Visualization,85,52,99,28,69,18,Visualization,Advanced
+S032,Deep Learning,42,93,63,145,68,34,AI,Beginner
+S109,Excel,53,40,80,25,64,18,Analytics,Beginner
+S032,Linux,44,47,59,177,45,42,Tools,Beginner
+S043,Python,45,70,44,38,63,56,Programming,Beginner
+S046,TensorFlow,75,88,75,56,60,39,AI,Intermediate
+S144,Git,92,46,67,154,38,46,Tools,Advanced
+S094,NumPy,56,68,54,181,63,16,Programming,Beginner
+S044,Computer Vision,95,86,93,158,61,34,AI,Advanced
+S027,Azure,66,88,60,17,84,8,Cloud,Intermediate
+S023,Machine Learning,55,79,78,78,67,5,AI,Beginner
+S027,Data Engineering,58,87,54,175,80,53,Engineering,Beginner
+S022,Computer Vision,48,74,81,137,45,44,AI,Beginner
+S119,Power BI,93,57,69,188,44,54,Visualization,Advanced
+S114,PyTorch,69,98,54,147,96,32,AI,Intermediate
+S048,Azure,75,53,46,71,73,56,Cloud,Intermediate
+S114,AWS,64,91,81,24,78,34,Cloud,Intermediate
+S107,Data Visualization,79,65,96,132,39,26,Visualization,Intermediate
+S130,Python,75,40,59,9,66,39,Programming,Intermediate
+S138,Git,63,60,56,189,57,26,Tools,Intermediate
+S028,Python,94,52,60,156,83,52,Programming,Advanced
+S145,Tableau,67,49,63,9,80,47,Visualization,Intermediate
+S127,Excel,74,92,40,76,62,24,Analytics,Intermediate
+S070,Computer Vision,83,41,39,49,92,52,AI,Advanced
+S009,PyTorch,62,43,75,151,83,27,AI,Intermediate
+S123,Statistics,59,51,40,70,80,36,Analytics,Beginner
+S105,Statistics,79,52,62,24,51,46,Analytics,Intermediate
+S111,Pandas,94,43,99,71,40,12,Programming,Advanced
+S068,SQL,75,75,62,179,50,27,Database,Intermediate
+S087,TensorFlow,66,59,77,187,40,32,AI,Intermediate
+S112,NLP,63,61,66,61,58,27,AI,Intermediate
+S147,Linux,66,80,59,148,64,12,Tools,Intermediate
+S077,MLOps,46,50,81,122,83,43,Engineering,Beginner
+S124,Data Visualization,65,62,69,186,99,57,Visualization,Intermediate
+S034,Data Visualization,48,63,37,53,45,11,Visualization,Beginner
+S032,Power BI,55,44,79,60,60,48,Visualization,Beginner
+S058,Python,55,58,81,181,79,44,Programming,Beginner
+S069,Statistics,60,60,42,134,37,6,Analytics,Intermediate
+S135,PyTorch,63,59,52,53,55,25,AI,Intermediate
+S002,Data Engineering,89,57,74,181,74,34,Engineering,Advanced
+S083,Excel,55,40,98,118,80,28,Analytics,Beginner
+S008,MLOps,86,48,63,148,51,28,Engineering,Advanced
+S106,Power BI,44,65,78,97,61,55,Visualization,Beginner
+S039,PyTorch,76,66,68,14,70,30,AI,Intermediate
+S126,Power BI,88,46,73,70,72,20,Visualization,Advanced
+S108,Excel,90,95,69,196,67,16,Analytics,Advanced
+S111,Data Visualization,69,69,57,70,44,58,Visualization,Intermediate
+S022,Excel,65,90,75,194,77,52,Analytics,Intermediate
+S010,Statistics,68,48,100,104,53,33,Analytics,Intermediate
+S131,Big Data,48,43,99,143,59,34,Engineering,Beginner
+S003,Big Data,98,88,95,119,51,32,Engineering,Advanced
+S060,Python,57,60,47,86,85,48,Programming,Beginner
+S092,Tableau,76,86,55,93,30,40,Visualization,Intermediate
+S149,Power BI,48,77,55,181,47,60,Visualization,Beginner
+S096,PyTorch,43,83,70,12,58,45,AI,Beginner
+S026,Azure,58,43,69,113,66,15,Cloud,Beginner
+S060,Data Engineering,74,52,66,133,62,12,Engineering,Intermediate
+S014,Tableau,89,40,51,52,49,12,Visualization,Advanced
+S090,Statistics,64,86,51,120,46,47,Analytics,Intermediate
+S145,Pandas,72,95,90,54,60,60,Programming,Intermediate
+S150,Tableau,69,44,68,26,36,28,Visualization,Intermediate
+S080,TensorFlow,79,88,83,116,88,6,AI,Intermediate
+S062,Linux,72,50,54,118,86,26,Tools,Intermediate
+S108,Data Visualization,94,89,100,34,32,55,Visualization,Advanced
+S070,Data Engineering,62,99,39,86,59,51,Engineering,Intermediate
+S011,Data Engineering,63,71,57,125,75,39,Engineering,Intermediate
+S081,Deep Learning,81,87,43,151,94,11,AI,Advanced
+S007,Linux,63,72,30,192,65,31,Tools,Intermediate
+S029,Linux,47,81,88,26,42,46,Tools,Beginner
+S081,Big Data,48,78,68,190,45,21,Engineering,Beginner
+S077,Computer Vision,72,58,72,80,94,57,AI,Intermediate
+S019,NLP,42,82,51,178,48,9,AI,Beginner
+S146,Tableau,49,82,52,150,55,46,Visualization,Beginner
+S002,Excel,66,55,41,50,31,7,Analytics,Intermediate
+S106,Azure,87,95,54,140,80,34,Cloud,Advanced
+S100,Tableau,71,52,70,185,59,6,Visualization,Intermediate
+S006,Deep Learning,57,44,91,196,41,35,AI,Beginner
+S054,Linux,83,78,50,38,31,32,Tools,Advanced
+S109,Deep Learning,45,48,50,101,94,28,AI,Beginner
+S026,Deep Learning,82,60,40,55,97,46,AI,Advanced
+S095,SQL,83,96,87,93,73,59,Database,Advanced
+S042,Python,76,87,30,116,90,12,Programming,Intermediate
+S053,Deep Learning,40,91,37,53,63,12,AI,Beginner
+S005,Pandas,53,53,56,52,91,36,Programming,Beginner
+S069,PyTorch,46,43,56,198,56,48,AI,Beginner
+S010,Data Visualization,72,46,93,13,80,20,Visualization,Intermediate
+S149,Excel,76,60,64,56,43,38,Analytics,Intermediate
+S086,Power BI,49,57,53,178,77,39,Visualization,Beginner
+S051,Linux,83,49,86,42,50,48,Tools,Advanced
+S127,Azure,62,66,38,136,44,42,Cloud,Intermediate
+S120,Azure,83,89,57,62,39,5,Cloud,Advanced
+S124,Excel,60,46,77,80,79,60,Analytics,Intermediate
+S149,Big Data,86,89,35,28,88,51,Engineering,Advanced
+S128,PyTorch,86,93,84,129,64,28,AI,Advanced
+S042,NumPy,56,97,73,9,42,13,Programming,Beginner
+S085,Pandas,69,61,83,170,80,45,Programming,Intermediate
+S149,PyTorch,50,45,72,66,40,16,AI,Beginner
+S087,TensorFlow,44,54,96,9,91,31,AI,Beginner
+S120,Machine Learning,61,56,61,101,45,46,AI,Intermediate
+S138,TensorFlow,82,58,49,94,89,30,AI,Advanced
+S081,Power BI,65,71,63,54,48,26,Visualization,Intermediate
+S023,Git,95,77,42,54,63,42,Tools,Advanced
+S020,Pandas,91,59,74,162,53,22,Programming,Advanced
+S132,Data Visualization,75,65,37,40,91,39,Visualization,Intermediate
+S028,Computer Vision,54,59,50,66,97,56,AI,Beginner
+S075,Excel,48,57,86,120,72,5,Analytics,Beginner
+S029,Power BI,44,71,58,25,51,32,Visualization,Beginner
+S123,Big Data,69,58,82,176,35,13,Engineering,Intermediate
+S051,SQL,86,94,85,36,66,58,Database,Advanced
+S138,Power BI,77,95,32,136,46,54,Visualization,Intermediate
+S087,Deep Learning,44,42,78,189,100,57,AI,Beginner
+S058,NumPy,60,88,100,134,96,10,Programming,Intermediate
+S047,TensorFlow,55,84,64,95,68,32,AI,Beginner
+S023,NLP,69,57,97,37,58,54,AI,Intermediate
+S018,AWS,42,64,75,177,58,59,Cloud,Beginner
+S036,Computer Vision,75,97,97,151,64,60,AI,Intermediate
+S142,Python,56,98,93,158,95,40,Programming,Beginner
+S066,Azure,53,65,85,150,74,19,Cloud,Beginner
+S078,Python,46,70,88,125,47,42,Programming,Beginner
+S077,Computer Vision,59,46,87,27,80,40,AI,Beginner
+S121,Deep Learning,54,73,63,193,87,28,AI,Beginner
+S136,SQL,81,78,58,158,80,34,Database,Advanced
+S026,Statistics,91,46,77,140,97,45,Analytics,Advanced
+S066,Linux,96,96,97,107,54,42,Tools,Advanced
+S081,Data Visualization,74,42,31,200,91,10,Visualization,Intermediate
+S016,NLP,78,76,52,187,40,19,AI,Intermediate
+S031,PyTorch,64,64,84,108,97,52,AI,Intermediate
+S026,SQL,48,49,51,138,75,8,Database,Beginner
+S022,Big Data,70,98,95,135,54,60,Engineering,Intermediate
+S088,Azure,70,41,35,189,30,51,Cloud,Intermediate
+S122,Tableau,68,81,89,135,30,37,Visualization,Intermediate
+S073,Python,69,93,60,134,98,41,Programming,Intermediate
+S144,Data Visualization,85,82,51,153,50,37,Visualization,Advanced
+S024,NLP,94,71,36,199,61,49,AI,Advanced
+S007,Azure,100,86,94,33,73,23,Cloud,Advanced
+S070,SQL,93,82,44,187,40,14,Database,Advanced
+S031,Data Engineering,40,59,77,15,99,29,Engineering,Beginner
+S142,Excel,91,62,74,119,46,42,Analytics,Advanced
+S129,Machine Learning,86,73,38,188,73,37,AI,Advanced
+S129,Computer Vision,78,55,57,109,77,23,AI,Intermediate
+S101,NumPy,77,61,82,117,58,16,Programming,Intermediate
+S061,Azure,86,82,73,31,60,30,Cloud,Advanced
+S016,Linux,73,57,90,157,39,30,Tools,Intermediate
+S144,Data Engineering,71,87,81,74,48,23,Engineering,Intermediate
+S053,Data Visualization,70,96,92,187,39,19,Visualization,Intermediate
+S112,NLP,85,99,45,101,30,16,AI,Advanced
+S124,Machine Learning,100,88,97,116,83,33,AI,Advanced
+S041,Statistics,61,74,60,168,43,33,Analytics,Intermediate
+S077,SQL,71,85,76,130,63,20,Database,Intermediate
+S091,Data Visualization,76,53,88,151,75,17,Visualization,Intermediate
+S146,Git,74,65,52,184,59,44,Tools,Intermediate
+S124,Computer Vision,91,91,72,143,93,51,AI,Advanced
+S027,Data Engineering,62,75,33,191,38,30,Engineering,Intermediate
+S075,Machine Learning,46,52,70,115,92,17,AI,Beginner
+S072,Tableau,81,76,89,52,38,31,Visualization,Advanced
+S086,Pandas,65,68,42,7,72,6,Programming,Intermediate
+S144,Python,72,83,64,193,52,37,Programming,Intermediate
+S046,Pandas,49,60,100,128,86,14,Programming,Beginner
+S002,Azure,70,48,47,51,51,38,Cloud,Intermediate
+S112,SQL,40,54,35,143,56,21,Database,Beginner
+S144,Excel,88,81,96,53,69,8,Analytics,Advanced
+S009,Data Engineering,67,64,77,63,97,39,Engineering,Intermediate
+S060,Excel,46,54,64,14,96,49,Analytics,Beginner
+S084,Tableau,62,72,97,145,70,14,Visualization,Intermediate
+S032,Linux,83,63,42,79,65,36,Tools,Advanced
+S027,Git,51,77,30,89,58,26,Tools,Beginner
+S145,MLOps,46,99,97,87,44,37,Engineering,Beginner
+S080,Big Data,41,94,93,88,99,9,Engineering,Beginner
+S097,TensorFlow,79,73,35,102,80,28,AI,Intermediate
+S055,SQL,75,40,74,26,59,29,Database,Intermediate
+S009,Tableau,85,91,82,33,61,48,Visualization,Advanced
+S145,Big Data,100,93,66,189,69,54,Engineering,Advanced
+S079,TensorFlow,63,50,79,142,30,17,AI,Intermediate
+S096,Statistics,43,94,56,109,39,39,Analytics,Beginner
+S149,AWS,70,77,50,161,61,50,Cloud,Intermediate
+S121,Big Data,61,72,58,181,68,27,Engineering,Intermediate
+S043,Big Data,68,41,83,182,87,38,Engineering,Intermediate
+S015,Power BI,99,74,77,86,40,14,Visualization,Advanced
+S062,NLP,82,80,84,140,87,14,AI,Advanced
+S117,Linux,86,65,96,158,35,39,Tools,Advanced
+S045,Tableau,86,56,43,75,94,28,Visualization,Advanced
+S057,SQL,71,44,76,125,50,7,Database,Intermediate
+S140,PyTorch,56,74,80,36,69,26,AI,Beginner
+S091,Machine Learning,65,42,61,198,65,22,AI,Intermediate
+S132,PyTorch,98,87,59,69,48,48,AI,Advanced
+S073,Python,51,45,94,70,47,36,Programming,Beginner
+S045,TensorFlow,41,75,76,45,36,45,AI,Beginner
+S009,Git,78,48,53,81,57,48,Tools,Intermediate
+S110,NLP,63,54,74,27,50,51,AI,Intermediate
+S038,SQL,82,88,82,58,38,9,Database,Advanced
+S007,Statistics,89,44,36,91,40,55,Analytics,Advanced
+S139,Git,96,79,97,147,95,48,Tools,Advanced
+S044,Pandas,73,62,78,60,84,57,Programming,Intermediate
+S045,AWS,43,57,80,130,69,43,Cloud,Beginner
+S034,NLP,51,99,94,198,45,56,AI,Beginner
+S107,Statistics,53,83,60,181,91,7,Analytics,Beginner
+S042,MLOps,75,58,49,176,58,43,Engineering,Intermediate
+S097,Git,41,69,65,158,59,54,Tools,Beginner
+S029,Pandas,45,68,64,136,91,5,Programming,Beginner
+S094,Python,80,41,77,101,33,36,Programming,Advanced
